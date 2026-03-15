@@ -436,7 +436,7 @@ function App() {
 
       <footer className="py-12 px-6 border-t border-white/10 text-center">
         <p className="text-gray-600 font-mono text-xs tracking-widest uppercase">
-          © 2024 SAMANNAZ BARI'S LABORATORY // ARCHITECTING GENETIC SYSTEMS
+          © 2026 SAMANNAZ BARI'S LABORATORY // ARCHITECTING GENETIC SYSTEMS
         </p>
       </footer>
     </div>
